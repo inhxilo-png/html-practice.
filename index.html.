@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>Менің бірінші парақшам</title>
+</head>
+<body>
+Абай атындағы Қазақ ұлттық педагогикалық университеті
+</body>
+</html>
+
+<html>
+<head>
+<title>2 бет</title>
+</head>
+
+<body bgcolor="pink">
+
+<p align="center">
+<font color="red" size="14">
+Сайт құру. HTML
+</font>
+</p>
+
+<font color="blue" size="10">
+Web- бет дегеніміз желідегі барлық ақпаратты сақтайтын құжат. Web- бет кішігірім мәтін не үлкен мәтіннің бір бөлігі. <br>
+
+Web- беттерге сілтеме ретінде тақырыпқа байланысты басқа Web- бетте жазылған сөз не сөз тіркестері арнайы команда бойынша белгіленіп қойылады. <br>
+</font>
+
+</body>
+</html>
+
+<html>
+<head>
+<title>3 бет</title>
+</head>
+
+<body background="77.jpg">
+
+<font color="red" size="26">
+<b>E-government</b>
+</font>
+<br>
+
+<font color="green" size="20">
+<b><i><u>For citizenry</u></i></b>
+</font>
+
+<ol>
+<font size="6">
+<li>Family</li>
+<li>Healthcare</li>
+<li>Education</li>
+<li>Real Estate</li>
+</font>
+</ol>
+
+<font color="green" size="20">
+<b><i><u>For Businesses</u></i></b>
+</font>
+
+<ul type="A">
+<li>Industry</li>
+<li>Licensing and Accreditation</li>
+<li>Taxes</li>
+</ul>
+
+</body>
+</html>
+
+<html>
+<head>
+<title>3 бет</title>
+</head>
+
+<body bgcolor="yellow">
+<br><br><br><br><br>
+
+<img src="1.jpg" border="10" width="30%" height="50%">
+
+</body>
+</html>
+
+
+
+<html>
+<head>
+<title>Менің бірінші парақшам</title>
+</head>
+
+<body bgcolor="pink">
+
+<table border="3" width="80%" bgcolor="yellow">
+
+<tr>
+<td><img src="ҚазҰПУ_.jpg"></td>
+<td><font size="20">KAZNPU</font></td>
+</tr>
+
+<tr>
+<td colspan="2"></td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
+
+<html>
+<head>
+<title>Гиперсілтеме</title>
+</head>
+
+<body>
+
+Гиперсілтемеге арналған ТЕГ
+
+<a href="https://www.kaznpu.kz/ru/">
+ҚазҰПУ
+</a>
+
+</body>
+</html>
+
+
+<html>
+<head>
+<title>Форма</title>
+</head>
+
+<body bgcolor="pink">
+
+<font color="green" size="26">
+АКТ студенттері
+</font>
+<br>
+
+<font color="blue" size="16">
+Мамандығыңыз
+</font>
+<br>
+
+<input type="text" size="80">
+<br>
+
+<font color="blue" size="16">
+Курс
+</font>
+<br>
+
+<font size="6">
+1 <input type="checkbox">
+<br>
+2 <input type="checkbox">
+<br>
+3 <input type="checkbox">
+<br>
+4 <input type="checkbox">
+<br>
+</font>
+
+<hr color="red" size="25">
+
+Өзің туралы мәлімет енгізіңіз
+<br>
+
+<textarea rows="10" cols="50">ТЕКСТ ОРНЫ</textarea>
+
+</body>
+</html>
